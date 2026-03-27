@@ -1,0 +1,2 @@
+# Task: Add admin and teacher roles to users migration - COMPLETED\n\n## Steps:\n- [x] 1. Create TODO.md with plan steps\n- [x] 2. Edit database/migrations/0001_01_01_000000_create_users_table.php to add enum roles\n- [x] 3. Update TODO.md with completion status\n- [x] 4. Run migrations and complete task\n\nMigration updated successfully. Roles 'student', 'teacher', 'admin' now supported with 'student' default.
+
